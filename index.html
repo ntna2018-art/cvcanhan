@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Cá Nhân</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+  margin: 0;
+  background: #fdeff4;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  width: 210mm; /* khổ A4 chiều ngang */
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+  .container {
+    box-shadow: none;
+    margin: 0;
+    width: 210mm;
+    height: 297mm;
+    page-break-after: always;
+  }
+}
+
+
+
+    .left {
+      width: 40%;
+      background-color: #f06292; /* hồng đậm */
+      color: white;
+      padding: 30px 25px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 10px;
+      border: 3px solid #fff;
+    }
+
+    .profile h2 {
+      margin: 10px 0 5px;
+      text-transform: uppercase;
+    }
+
+    .profile p {
+      font-size: 14px;
+      color: #ffeef5;
+    }
+
+    h3 {
+      margin-top: 25px;
+      border-bottom: 1px solid #ffb6c1;
+      padding-bottom: 5px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .right {
+      width: 60%;
+      background-color: white;
+      padding: 30px 35px;
+    }
+
+    .right h1 {
+      margin: 0;
+      font-size: 28px;
+      text-transform: uppercase;
+      color: #e91e63;
+    }
+
+    .right h2 {
+      font-size: 20px;
+      color: #d81b60;
+      margin-top: 25px;
+      border-bottom: 2px solid #f8bbd0;
+      padding-bottom: 5px;
+    }
+
+    .right p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .date {
+      font-weight: bold;
+      color: #ec407a;
+    }
+
+  
+    .skill {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .bar {
+      height: 6px;
+      background: #ffb6c1;
+      border-radius: 3px;
+      overflow: hidden;
+      margin-top: 3px;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      background: #fff;
+    }
+
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .left, .right {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="left">
+      <div class="profile">
+        <img src="z6463711098300_002_aa7cdb4376d3a4d1e96ffced07f53d52.jpg" alt="Ảnh đại diện">
+        <h2>Nguyễn Thị Ngọc Ánh</h2>
+        <p>Sư phạm tin học</p>
+      </div>
+
+      <h3>Giới thiệu</h3>
+      <p>Tôi là sinh viên ngành Sư phạm Tin học, có kiến thức vững vàng về công nghệ thông tin và phương pháp giảng dạy hiện đại. Tôi yêu thích việc truyền đạt kiến thức, luôn tìm cách kết hợp kỹ năng lập trình, thiết kế và công nghệ số vào quá trình học tập để giúp học sinh tiếp cận CNTT một cách sáng tạo và hiệu quả.</p>
+
+      <h3>Liên hệ</h3>
+      <ul>
+        <li>📍 TP. Hồ Chí Minh, Việt Nam</li>
+        <li>📞 0383 666 142</li>
+        <li>✉️ ntna035642@gmail.com</li>
+      </ul>
+
+      <h3>Kỹ năng</h3>
+      <div class="skill">
+        HTML / CSS
+        <div class="bar"><span style="width: 90%"></span></div>
+      </div>
+      <div class="skill">
+        JavaScript
+        <div class="bar"><span style="width: 75%"></span></div>
+      </div>
+      <div class="skill">
+        Photoshop
+        <div class="bar"><span style="width: 45%"></span></div>
+      </div>
+      <div class="skill">
+        ReactJS
+        <div class="bar"><span style="width: 70%"></span></div>
+      </div>
+
+      <h3>Sở thích</h3>
+      <p>Đọc sách, chơi thể thao, thiết kế đồ họa, chụp ảnh.</p>
+
+      <h3>Người giới thiệu</h3>
+      <p>
+        Mr. Hậu<br>
+        Facebook: https://www.facebook.com/share/14NETo8ENcA/
+      </p>
+    </div>
+
+
+    <div class="right">
+      <h1>Nguyễn Thị Ngọc Ánh</h1>
+      <p><strong>Vị trí:</strong> Sư phạm Tin học</p>
+
+      <div class="section">
+        <h2>Học vấn</h2>
+        <p><span class="date">2022–2025</span> – Trường THPT chuyên Hùng Vương - Chuyên Tin học </p>
+        <p><span class="date">2025–2029</span> – Đại học Sư phạm TP.HCM - HCMUE</p>
+      </div>
+
+      <div class="section">
+        <h2>Kinh nghiệm làm việc</h2>
+        <p>Tôi là sinh viên ngành Sư phạm Tin học, đang tìm kiếm cơ hội để áp dụng kiến thức chuyên ngành vào thực tế giảng dạy.
+Trong quá trình học tập, tôi đã hoàn thành nhiều bài giảng mô phỏng và dự án nhỏ, rèn luyện được kỹ năng soạn giáo án, trình bày, sử dụng công nghệ thông tin trong giảng dạy.</p>
+      </div>
+      <div class="section">
+  <h2>Hoạt động & Thành tích</h2>
+  <ul>
+    <li>Đội tuyển tin học cấp trường.</li>
+    <li>Đội tuyển toán cấp tỉnh.</li>
+  </ul>
+</div>
+
+
+      <div class="section">
+        <h2>Chứng chỉ</h2>
+        <ul>
+          
+          <li>IELTS 6.0 – 2024</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
